@@ -1,0 +1,69 @@
+SIM_OVERRIDE,UNUSED,title,Simulation Override
+SIM_OVERRIDE,UNUSED,divider
+SIM_OVERRIDE,UNUSED,title,Phase Max Times
+SIM_OVERRIDE,simulation_settings_override/phase_max_times/phase_1,field,Phase_1,5,5,true
+SIM_OVERRIDE,simulation_settings_override/phase_max_times/phase_2,field,Phase_2,30,30,true
+SIM_OVERRIDE,simulation_settings_override/phase_max_times/phase_3,field,Phase_3,30,30,true
+SIM_OVERRIDE,simulation_settings_override/phase_max_times/phase_4a,field,Phase_4a,15,15,true
+SIM_OVERRIDE,simulation_settings_override/phase_max_times/phase_4c,field,Phase_4c,10,10,true
+SIM_OVERRIDE,simulation_settings_override/phase_max_times/phase_5,field,Phase_5,300,300,true
+SIM_OVERRIDE,simulation_settings_override/phase_max_times/phase_6,field,Phase_6,600,600,true
+SIM_OVERRIDE,simulation_settings_override/phase_max_times/phase_7,field,Phase_7,600,600,true
+
+MISC,UNUSED,title,Metadata & Altitude
+MISC,rocket_inputs/metadata/simulation_name,field,Simulation Name,,joel_table_3_1_validation,false
+MISC,rocket_inputs/metadata/simulation_type,field,Simulation Type,unsteady,steady,false
+
+TANK,UNUSED,title,Tank
+TANK,rocket_inputs/CV_inputs/CV1_tank/model,multiselect,Model,joel
+TANK,rocket_inputs/CV_inputs/CV1_tank/tank_internal_radius_m,field,Internal Radius (m),,0.064,true
+TANK,rocket_inputs/CV_inputs/CV1_tank/tank_internal_shell_length_m,field,Internal Shell Length (m),,0.838,true
+TANK,rocket_inputs/CV_inputs/CV1_tank/tank_internal_volume_m3,field,Internal Volume (m3),,0.0108,true
+TANK,rocket_inputs/CV_inputs/CV1_tank/tank_temperature_K,field,Temperature (K),,298.15,true
+TANK,rocket_inputs/CV_inputs/CV1_tank/tank_oxidizer_mass_kg,field,Oxidizer Mass (kg),,7.035,true
+TANK,rocket_inputs/CV_inputs/CV1_tank/dip_tube_external_radius_m,field,Dip Tube External Radius (m),,0.003175,true
+TANK,rocket_inputs/CV_inputs/CV1_tank/dip_tube_internal_radius_m,field,Dip Tub Internal Radius (m),,0.002286,true
+TANK,rocket_inputs/CV_inputs/CV1_tank/dip_tube_length_m,field,Dip Tube Length (m),,0.140,true
+TANK,rocket_inputs/CV_inputs/CV1_tank/tank_ullage_fraction,field,Ullage Fraction,,0.20,true
+
+VALVE&INJ,UNUSED,title,Valve
+VALVE&INJ,rocket_inputs/CV_inputs/CV2_valve/model,multiselect,Model,linear
+VALVE&INJ,rocket_inputs/CV_inputs/CV2_valve/valve_time_constant_s,field,Time Constant (s),,0,true
+VALVE&INJ,UNUSED,divider
+VALVE&INJ,UNUSED,title,Injector
+VALVE&INJ,rocket_inputs/CV_inputs/CV3_injector/model,multiselect,Model,joel
+VALVE&INJ,rocket_inputs/CV_inputs/CV3_injector/injector_discharge_coefficient,field,Discharge Coefficient (Ci),1,1,true
+VALVE&INJ,rocket_inputs/CV_inputs/CV3_injector/injector_number_of_holes,field,Number of Holes (Ni),,10,true
+VALVE&INJ,rocket_inputs/CV_inputs/CV3_injector/injector_hole_area_m2,field,Hole Area (m2),,379e-6,false
+VALVE&INJ,rocket_inputs/CV_inputs/CV3_injector/feed_pressure_loss_Pa,field,Feed Pressure loss (Pa),,34500,true
+
+CHAMBER&NOZZLE,UNUSED,title,Combustion Chamber
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV4_chamber/model,multiselect,Model,joel
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV4_chamber/chamber_fuel_length_m,field,Fuel Length (m),,0.61,true
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV4_chamber/chamber_fuel_density_kgm3,field,Fuel Density (kg/m3),,900,true
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV4_chamber/chamber_fuel_external_radius_m,field,Fuel External Radius (m),,0.039497,true
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV4_chamber/chamber_regression_rate_scaling_constant,field,Regression Rate Scaling Constant,,.00032,true
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV4_chamber/chamber_regression_rate_exponent,field,Regression Rate Exponent,,0.555,true
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV4_chamber/pre_chamber_volume_m3,field,Pre-Chamber Volume (m3),,.000218,true
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV4_chamber/post_chamber_volume_m3,field,Post-Chamber Volume,,.000885,true
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV4_chamber/chamber_fuel_mass_kg,field,Fuel Mass (kg),,1.639,true
+
+CHAMBER&NOZZLE,UNUSED,title,Nozzle
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV5_nozzle/model,multiselect,Model,joel
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV5_nozzle/nozzle_throat_radius_m,field,Throat Radius (m),,.0233,true
+CHAMBER&NOZZLE,rocket_inputs/CV_inputs/CV5_nozzle/nozzle_exit_radius_m,field,Exit Radius (m),,.0381,true
+
+TRAJECTORY,UNUSED,title,Trajectory
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/model,multiselect,Model,2dof
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/rocket_dry_mass_kg,field,Rocket Dry Mass (kg),,52.5,true
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/rocket_drag_coefficient,field,Rocket Drag Coefficient,,0.529,true
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/rocket_frontal_area_m2,field,Rocket Frontal Area (m2),,0.019478,true
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/rocket_launch_angle_deg,field,Rocket Launch Angle (deg),,6,true
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/launch_site_altitude_asl_m,field,Altitude,1402,1402,true
+TRAJECTORY,UNUSED,title,Drogue Parachute
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/drogue_parachute_drag_coefficient,field,Drag Coefficient,,1.55,true
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/drogue_parachute_frontal_area_m2,field,Frontal Area (m2),,1.17,true
+TRAJECTORY,UNUSED,title,Main Parachute
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/main_parachute_deployment_altitude_agl_m,field,Deployment Altitude,,457,true
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/main_parachute_drag_coefficient,field,Drag Coefficient,,2.2,true
+TRAJECTORY,rocket_inputs/CV_inputs/CV6_trajectory/main_parachute_frontal_area_m2,field,Frontal Area (m2),,10.5,true

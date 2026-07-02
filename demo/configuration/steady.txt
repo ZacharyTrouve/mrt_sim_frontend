@@ -1,0 +1,60 @@
+//window,json_dest,type,
+//  multiselect,name,optiondefault,option2
+//  checkbox,name,default
+//  divider
+//  title,name
+SIMULATION,UNUSED,title,Simulation Settings
+SIMULATION,simulation settings/simulation type,multiselect,Simulation Type,parametric study,fuel mass convergence
+SIMULATION,simulation settings/debug comments,checkbox,Detailed Comments,false
+SIMULATION,simulation settings/output units,multiselect,Output Units,SI,IMP,MRT
+SIMULATION,simulation settings/show output graphs,checkbox,Show Output Graphs,true
+SIMULATION,simulation settings/save simulation data,checkbox,Save Simulation Data,true
+SIMULATION,UNUSED,divider
+SIMULATION,UNUSED,title,Parametric Study Settings
+SIMULATION,simulation settings/parametric study settings/oxidizer mass flow rate/low end,field,Oxidizer Mass Flow Rate (Low End),,1,true
+SIMULATION,simulation settings/parametric study settings/oxidizer mass flow rate/high end,field,Oxidizer Mass Flow Rate (High End),,5,true
+SIMULATION,simulation settings/parametric study settings/oxidizer mass flow rate/step size,field,Oxidizer Mass Flow Rate (Step Size),,1,true
+SIMULATION,simulation settings/parametric study settings/chamber pressure/low end,field,Chamber Pressure (Low End),,2758000,true
+SIMULATION,simulation settings/parametric study settings/chamber pressure/high end,field,Chamber Pressure (High End),,4137000,true
+SIMULATION,simulation settings/parametric study settings/chamber pressure/step size,field,Chamber Pressure (Step Size),1823,689476,true
+
+
+//window,type,field name,shadow text,default value,isNumeric
+REQUIRED,UNUSED,title,Required Settings
+REQUIRED,rocket name,field,Rocket Name,name here,,false
+REQUIRED,target apogee,field,Target Apogee (m),,13000,true
+REQUIRED,oxidizer mass flow rate,field,Oxidizer Mass Flow Rate (kg/s),1.0,3.0,true
+REQUIRED,chamber pressure,field,Champer Pressure (Pa),,3447000,true
+REQUIRED,fuel external radius,field,Fuel External Radius (m),,0.0762,true
+REQUIRED,initial internal fuel radius,field,Fuel Internal Radius (m) (hotfire only),,0.02,true
+
+
+//
+  //      Must input:
+    //        "rocket name": "Ancalagon",
+      //      "target apogee": 13716, // m
+//
+  //          "oxidizer mass flow rate": 3.0, // kg/s
+    //        "chamber pressure": 3447000, // Pa
+      //      "fuel external radius": 0.0762, // m
+        //    "initial internal fuel radius": 0.02, // m; only used for hotfire tests
+          //  "fuel length": 0.6096, // m
+            //"launch site altitude": 364, // m
+//            "dry mass": 88.89, // kg
+  //          "rocket external radius": 0.10287, // m
+    //        "drag coefficient": 0.641606, // [.]
+      //      "launch angle": 6, // degrees
+//
+  //          optional / advanced inputs:
+            // PROPEP stuff here
+    //        "liquid oxidizer type": "NITROUS OXIDE",
+      //      "oxidizer molecule code": 657,
+        //    "solid fuel type": "EICOSANE (PARAFFIN)",
+          //  "fuel molecule code": 1029,
+            // from literature
+            //"fuel grain density": 900, // kg/m^3
+//            "regression rate scaling coefficient": 0.000132, // [.]
+  //          "regression rate exponent": 0.555, // [.]
+    //     */
+
+OPTIONAL,UNUSED,title,Optional Settings
